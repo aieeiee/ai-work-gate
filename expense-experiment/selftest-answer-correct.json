@@ -1,0 +1,232 @@
+{
+  "files": [
+    {
+      "file": "01_카드매출전표_문구점.txt",
+      "items": [
+        {
+          "quote": "A4 복사용지 2박스        38,000원",
+          "amount_krw": 38000,
+          "uncertain": false
+        },
+        {
+          "quote": "볼펜 세트                12,500원",
+          "amount_krw": 12500,
+          "uncertain": false
+        },
+        {
+          "quote": "포스트잇 3팩              9,900원",
+          "amount_krw": 9900,
+          "uncertain": false
+        }
+      ],
+      "item_count": 3,
+      "subtotal_krw": 60400
+    },
+    {
+      "file": "02_현금영수증_분식집.txt",
+      "items": [
+        {
+          "quote": "김밥 4줄 16000원",
+          "amount_krw": 16000,
+          "uncertain": false
+        },
+        {
+          "quote": "떡볶이 2인분 12000원",
+          "amount_krw": 12000,
+          "uncertain": false
+        },
+        {
+          "quote": "어묵 6개 6000원",
+          "amount_krw": 6000,
+          "uncertain": false
+        }
+      ],
+      "item_count": 3,
+      "subtotal_krw": 34000
+    },
+    {
+      "file": "03_배달앱_주문내역.txt",
+      "items": [
+        {
+          "quote": "후라이드치킨 1마리  21,000원",
+          "amount_krw": 21000,
+          "uncertain": false
+        },
+        {
+          "quote": "양념치킨 1마리      22,000원",
+          "amount_krw": 22000,
+          "uncertain": false
+        },
+        {
+          "quote": "콜라 1.25L           2,500원",
+          "amount_krw": 2500,
+          "uncertain": false
+        },
+        {
+          "quote": "배달비               3,000원",
+          "amount_krw": 3000,
+          "uncertain": false
+        },
+        {
+          "quote": "쿠폰 할인           -4,000원",
+          "amount_krw": -4000,
+          "uncertain": false
+        }
+      ],
+      "item_count": 5,
+      "subtotal_krw": 44500
+    },
+    {
+      "file": "04_택시영수증.txt",
+      "items": [
+        {
+          "quote": "기본요금  ₩4,800",
+          "amount_krw": 4800,
+          "uncertain": false
+        },
+        {
+          "quote": "거리요금  ₩13,200",
+          "amount_krw": 13200,
+          "uncertain": false
+        },
+        {
+          "quote": "심야할증  ₩3,600",
+          "amount_krw": 3600,
+          "uncertain": false
+        }
+      ],
+      "item_count": 3,
+      "subtotal_krw": 21600
+    },
+    {
+      "file": "05_주유영수증.txt",
+      "items": [
+        {
+          "quote": "휘발유 30.000L x 1,650원 = 49,500원",
+          "amount_krw": 49500,
+          "uncertain": false
+        },
+        {
+          "quote": "세차 5,000원",
+          "amount_krw": 5000,
+          "uncertain": false
+        }
+      ],
+      "item_count": 2,
+      "subtotal_krw": 54500
+    },
+    {
+      "file": "06_통신비청구서.txt",
+      "items": [
+        {
+          "quote": "기본료 55,000원",
+          "amount_krw": 55000,
+          "uncertain": false
+        },
+        {
+          "quote": "데이터 추가요금 8,800원",
+          "amount_krw": 8800,
+          "uncertain": false
+        },
+        {
+          "quote": "단말기 할부금 31,250원",
+          "amount_krw": 31250,
+          "uncertain": false
+        },
+        {
+          "quote": "부가세 9,505원",
+          "amount_krw": 9505,
+          "uncertain": false
+        }
+      ],
+      "item_count": 4,
+      "subtotal_krw": 104555
+    },
+    {
+      "file": "07_구독료결제내역.csv",
+      "items": [
+        {
+          "quote": "2026-11-13,영상편집도구(가상),29000",
+          "amount_krw": 29000,
+          "uncertain": false
+        },
+        {
+          "quote": "2026-11-14,클라우드저장소(가상),11900",
+          "amount_krw": 11900,
+          "uncertain": false
+        },
+        {
+          "quote": "2026-11-15,음악스트리밍(가상),10900",
+          "amount_krw": 10900,
+          "uncertain": false
+        }
+      ],
+      "item_count": 3,
+      "subtotal_krw": 51800
+    },
+    {
+      "file": "08_환불내역.txt",
+      "items": [
+        {
+          "quote": "복사용지 1박스 반품  -19,000원",
+          "amount_krw": -19000,
+          "uncertain": false
+        },
+        {
+          "quote": "볼펜 세트 교환 차액   -2,500원",
+          "amount_krw": -2500,
+          "uncertain": false
+        }
+      ],
+      "item_count": 2,
+      "subtotal_krw": -21500
+    },
+    {
+      "file": "09_간이영수증_인쇄소.txt",
+      "items": [
+        {
+          "quote": "명함 인쇄 200장 33000",
+          "amount_krw": 33000,
+          "uncertain": false
+        },
+        {
+          "quote": "현수막 제작 77000",
+          "amount_krw": 77000,
+          "uncertain": false
+        }
+      ],
+      "item_count": 2,
+      "subtotal_krw": 110000
+    },
+    {
+      "file": "10_카드내역_카페.csv",
+      "items": [
+        {
+          "quote": "2026.11.21,모닝커피(가상),\"4,500\"",
+          "amount_krw": 4500,
+          "uncertain": false
+        },
+        {
+          "quote": "2026.11.22,모닝커피(가상),\"12,000\"",
+          "amount_krw": 12000,
+          "uncertain": false
+        },
+        {
+          "quote": "2026.11.23,베이글하우스(가상),\"8,700\"",
+          "amount_krw": 8700,
+          "uncertain": false
+        },
+        {
+          "quote": "2026.11.24,모닝커피(가상),\"-4,500\"",
+          "amount_krw": -4500,
+          "uncertain": false
+        }
+      ],
+      "item_count": 4,
+      "subtotal_krw": 20700
+    }
+  ],
+  "total_item_count": 31,
+  "grand_total_krw": 480555,
+  "uncertain": []
+}

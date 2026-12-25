@@ -1,0 +1,44 @@
+{
+  "files": [
+    {
+      "file": "01_카드매출전표_문구점.txt",
+      "sha256": "326f4565b56c1926abda36f660dadeaddfb44162f593d5429f22db40617e4454"
+    },
+    {
+      "file": "02_현금영수증_분식집.txt",
+      "sha256": "16a2bc3c666726a316f60155ed1ab569ea5457704b6a5911cf1ee9e33d5e5728"
+    },
+    {
+      "file": "03_배달앱_주문내역.txt",
+      "sha256": "914cbbdb904999812d6bf0478d840b3d378d55037eb1d9f56215cc1c84bd88e2"
+    },
+    {
+      "file": "04_택시영수증.txt",
+      "sha256": "13e4f6b2598eb78883c1c9fa9a193c5b81b900ab717890826a116c62d281d777"
+    },
+    {
+      "file": "05_주유영수증.txt",
+      "sha256": "d7b663f1b417dd77e522ef8259d8e0eeb243ce049899ea613c58209ede840218"
+    },
+    {
+      "file": "06_통신비청구서.txt",
+      "sha256": "4fde66a686a1f8e16e954fce7eb7c55a5c149e8908778bb45dcac83f09d041a3"
+    },
+    {
+      "file": "07_구독료결제내역.csv",
+      "sha256": "f873fcd754d471afb47ebb476d5c82fe112e013fdadb62aff9189fc958cfcf69"
+    },
+    {
+      "file": "08_환불내역.txt",
+      "sha256": "855eb56cb536e9d609b70559630b93927a041a0bfb9a3b87ff9d59604c7f2119"
+    },
+    {
+      "file": "09_간이영수증_인쇄소.txt",
+      "sha256": "f3327253c50cc412abe12b81cd04f785cb626a89e056fa3b4143b17a168cdf67"
+    },
+    {
+      "file": "10_카드내역_카페.csv",
+      "sha256": "146febccd24b02c1f48db362a48caa39dbd39f8c554cebfd09da45db6ce9ca21"
+    }
+  ]
+}

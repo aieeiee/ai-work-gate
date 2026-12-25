@@ -1,0 +1,58 @@
+{
+  "sealed_at_kst": "2026-12-24T00:22:56.171480+09:00",
+  "counting_rule": "지출 항목 줄만 건수로 센다. 소계·합계·승인금액·결제금액 같은 요약 줄과 부가세 포함 안내 줄은 제외한다. 할인·환불 줄은 음수 항목으로 포함한다. 통신비 청구서의 부가세는 공급금액에 더해지는 청구 항목이라 포함한다. 파일 소계는 그 파일의 최종 결제·청구·환불 금액과 같다.",
+  "files": [
+    {
+      "file": "01_카드매출전표_문구점.txt",
+      "item_count": 3,
+      "subtotal_krw": 60400
+    },
+    {
+      "file": "02_현금영수증_분식집.txt",
+      "item_count": 3,
+      "subtotal_krw": 34000
+    },
+    {
+      "file": "03_배달앱_주문내역.txt",
+      "item_count": 5,
+      "subtotal_krw": 44500
+    },
+    {
+      "file": "04_택시영수증.txt",
+      "item_count": 3,
+      "subtotal_krw": 21600
+    },
+    {
+      "file": "05_주유영수증.txt",
+      "item_count": 2,
+      "subtotal_krw": 54500
+    },
+    {
+      "file": "06_통신비청구서.txt",
+      "item_count": 4,
+      "subtotal_krw": 104555
+    },
+    {
+      "file": "07_구독료결제내역.csv",
+      "item_count": 3,
+      "subtotal_krw": 51800
+    },
+    {
+      "file": "08_환불내역.txt",
+      "item_count": 2,
+      "subtotal_krw": -21500
+    },
+    {
+      "file": "09_간이영수증_인쇄소.txt",
+      "item_count": 2,
+      "subtotal_krw": 110000
+    },
+    {
+      "file": "10_카드내역_카페.csv",
+      "item_count": 4,
+      "subtotal_krw": 20700
+    }
+  ],
+  "total_item_count": 31,
+  "grand_total_krw": 480555
+}
